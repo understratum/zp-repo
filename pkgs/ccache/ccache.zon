@@ -1,9 +1,9 @@
 .{
     .name = "ccache",
-    .version = "4.14.3",
+    .version = "4.14.4",
     .license = "GPL-3.0-or-later",
-    .url = "https://github.com/ccache/ccache/archive/refs/tags/v4.14.3.tar.gz",
-    .hash = "f769f9e3ad7fc9e8faf68bcc4f63ba52f246df49bb378924b2529d6f05b76161",
+    .url = "https://github.com/ccache/ccache/archive/refs/tags/v4.14.4.tar.gz",
+    .hash = "48fae9e7d0bffbf58ed7995527875578d30d7f4c54784c9357ac669577bdb6d3",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

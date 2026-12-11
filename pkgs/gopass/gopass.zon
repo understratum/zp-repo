@@ -1,9 +1,9 @@
 .{
     .name = "gopass",
-    .version = "1.17.5",
+    .version = "1.17.8",
     .license = "MIT",
-    .url = "https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.5.tar.gz",
-    .hash = "c098cad3a55d7c1021b84e12e8a2c0d6bf67f72b234902218b1413b2c01af95a",
+    .url = "https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.8.tar.gz",
+    .hash = "0f207f6f58b1cb9991d0f702d6c32fc75b75138f19a7b052bf5d21cfddcfc16d",
     .deps = .{"git"},
     .hooks = .{
         .post_install = .{},
