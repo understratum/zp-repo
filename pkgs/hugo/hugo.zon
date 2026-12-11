@@ -1,9 +1,9 @@
 .{
     .name = "hugo",
-    .version = "0.170.1",
+    .version = "0.172.1",
     .license = "Apache-2.0",
-    .url = "https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.1.tar.gz",
-    .hash = "bfbac02de9f08914545490ef17501cb0d89e63cc95e05e51d5bd9907da20505b",
+    .url = "https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.1.tar.gz",
+    .hash = "40a7df2aa70cd57037ef6f4fefd38f6a7b57e116beba8eba23583e1800f1b8ce",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

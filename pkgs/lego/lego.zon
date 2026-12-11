@@ -1,9 +1,9 @@
 .{
     .name = "lego",
-    .version = "5.8.0",
+    .version = "5.10.1",
     .license = "MIT",
-    .url = "https://github.com/go-acme/lego/archive/refs/tags/v5.8.0.tar.gz",
-    .hash = "c536853627d2480611cc728819b400d994cd02c02df6711808552183b762cb15",
+    .url = "https://github.com/go-acme/lego/archive/refs/tags/v5.10.1.tar.gz",
+    .hash = "ee9d39ad0c2b76cb2c4f2d8f63522644103b932d745a8e3bb05f375f81c0c1c9",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

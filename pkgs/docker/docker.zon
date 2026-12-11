@@ -1,9 +1,9 @@
 .{
     .name = "docker",
-    .version = "29.10.1",
+    .version = "29.10.2",
     .license = "Apache-2.0",
-    .url = "https://github.com/docker/cli/archive/refs/tags/v29.10.1.tar.gz",
-    .hash = "64701a1a4a2d3906f43809cd7b8636246e73432715d1fb279c35b18bca0e4b76",
+    .url = "https://github.com/docker/cli/archive/refs/tags/v29.10.2.tar.gz",
+    .hash = "484b866122bdd9a6487cba611b1dc8cd0fa1f5103555ea6fcfd313f3350b486b",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

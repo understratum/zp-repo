@@ -1,9 +1,9 @@
 .{
     .name = "traefik",
-    .version = "3.8.0",
+    .version = "3.8.2",
     .license = "MIT",
-    .url = "https://github.com/traefik/traefik/archive/refs/tags/v3.8.0.tar.gz",
-    .hash = "9c3a5a5aefd7d77cc2c7052b47cba3bb88764a81e07e5504aa9a7f0445e908a0",
+    .url = "https://github.com/traefik/traefik/archive/refs/tags/v3.8.2.tar.gz",
+    .hash = "3878cb544eb4412e46e631245970798cf602d7c78e33cec962d42e491475bbd0",
     .deps = .{},
     .hooks = .{
         .post_install = .{},
