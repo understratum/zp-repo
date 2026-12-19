@@ -1,9 +1,9 @@
 .{
     .name = "step-cli",
-    .version = "0.31.0",
+    .version = "0.31.1",
     .license = "Apache-2.0",
-    .url = "https://github.com/smallstep/cli/archive/refs/tags/v0.31.0.tar.gz",
-    .hash = "cc79207697f733eade1017a2be0da067362bf3bc0c05a6c68eeb7bbd288713d3",
+    .url = "https://github.com/smallstep/cli/archive/refs/tags/v0.31.1.tar.gz",
+    .hash = "23146b89c8d5f592c8e9eb73f0bde02b853960e9c5412a9f4d39b97ee4a305e3",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

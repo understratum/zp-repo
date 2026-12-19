@@ -1,9 +1,9 @@
 .{
     .name = "bacon",
-    .version = "3.26.0",
+    .version = "3.27.0",
     .license = "AGPL-3.0",
-    .url = "https://github.com/Canop/bacon/archive/refs/tags/v3.26.0.tar.gz",
-    .hash = "d86249d01175f83ce30c7d52d36ed3422855c7eef00907161e673d490955702d",
+    .url = "https://github.com/Canop/bacon/archive/refs/tags/v3.27.0.tar.gz",
+    .hash = "399bab77910997682e0753398372e2b4158e93c9fd9ecfdefa6ff214a013d66c",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

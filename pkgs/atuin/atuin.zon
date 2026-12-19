@@ -1,9 +1,9 @@
 .{
     .name = "atuin",
-    .version = "18.25.1",
+    .version = "18.29.0",
     .license = "MIT",
-    .url = "https://github.com/atuinsh/atuin/archive/refs/tags/v18.25.1.tar.gz",
-    .hash = "44e3376136fc5786868121955adabc824ea7f2e5e0e51345a95100b3bd6d4c91",
+    .url = "https://github.com/atuinsh/atuin/archive/refs/tags/v18.29.0.tar.gz",
+    .hash = "8688193356c2651dde7985453f0bcb6fa7969750454977264ee1976dedbd85a0",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

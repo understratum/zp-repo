@@ -1,9 +1,9 @@
 .{
     .name = "golangci-lint",
-    .version = "2.15.0",
+    .version = "2.16.0",
     .license = "GPL-3.0",
-    .url = "https://github.com/golangci/golangci-lint/archive/refs/tags/v2.15.0.tar.gz",
-    .hash = "5411598703f014f1128b209f3d46da6f9f2c99a68783c90f846b4db1c8c08742",
+    .url = "https://github.com/golangci/golangci-lint/archive/refs/tags/v2.16.0.tar.gz",
+    .hash = "06ae7c50ba351b53dab67ea7373b8b5bde3e3ad3039bcd0c26b4a9d978ed1d8d",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

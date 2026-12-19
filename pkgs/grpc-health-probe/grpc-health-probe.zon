@@ -1,9 +1,9 @@
 .{
     .name = "grpc-health-probe",
-    .version = "0.4.63",
+    .version = "0.4.65",
     .license = "Apache-2.0",
-    .url = "https://github.com/grpc-ecosystem/grpc-health-probe/archive/refs/tags/v0.4.63.tar.gz",
-    .hash = "52f19aae8af33d58028975f83a31c0c95436fe5c19482a14508a8efc118364fa",
+    .url = "https://github.com/grpc-ecosystem/grpc-health-probe/archive/refs/tags/v0.4.65.tar.gz",
+    .hash = "03659d68ff692f4b5d02e97249654f732454023f1a6f392e2034fc6238aad9c5",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

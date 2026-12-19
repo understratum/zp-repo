@@ -1,9 +1,9 @@
 .{
     .name = "doggo",
-    .version = "1.4.2",
+    .version = "1.5.0",
     .license = "GPL-3.0",
-    .url = "https://github.com/mr-karan/doggo/archive/refs/tags/v1.4.2.tar.gz",
-    .hash = "9c5d1d0d800f72e80d35f6731fa3a80435f5a1af08af900a6b77142600e19395",
+    .url = "https://github.com/mr-karan/doggo/archive/refs/tags/v1.5.0.tar.gz",
+    .hash = "b69036fa3d0d44e5097e60bb866710b6c0dbd3b8864c61915a8ce16d17aa2ba4",
     .deps = .{},
     .hooks = .{
         .post_install = .{},
