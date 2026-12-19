@@ -1,9 +1,9 @@
 .{
     .name = "uv",
-    .version = "0.13.10",
+    .version = "0.14.0",
     .license = "Apache-2.0",
-    .url = "https://github.com/astral-sh/uv/archive/refs/tags/0.13.10.tar.gz",
-    .hash = "70ca6903100629c77f0539ed2944dcada30d05448eee8bae51a2b28c36b02ca9",
+    .url = "https://github.com/astral-sh/uv/archive/refs/tags/0.14.0.tar.gz",
+    .hash = "7104c5c72c4d820f0f17827185eeae6e49130c734ee216d57f9dac8366ec0d45",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

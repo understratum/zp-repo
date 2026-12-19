@@ -1,9 +1,9 @@
 .{
     .name = "air",
-    .version = "1.67.4",
+    .version = "1.68.0",
     .license = "GPL-3.0",
-    .url = "https://github.com/air-verse/air/archive/refs/tags/v1.67.4.tar.gz",
-    .hash = "d74de50458f4f2cd744bb08a1acf84dbbcc99138ea0682176568f9a381a81887",
+    .url = "https://github.com/air-verse/air/archive/refs/tags/v1.68.0.tar.gz",
+    .hash = "aa1d7d3b83e88efa9150adb3f60a5c9b11fed6d5d7932dc4dc488f970642858d",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

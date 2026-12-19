@@ -1,9 +1,9 @@
 .{
     .name = "cloudflared",
-    .version = "2026.11.2",
+    .version = "2026.12.2",
     .license = "Apache-2.0",
-    .url = "https://github.com/cloudflare/cloudflared/archive/refs/tags/2026.11.2.tar.gz",
-    .hash = "e135894809a639d248f46636088ea8b659ed4d063be4873a541b2d9c2de36790",
+    .url = "https://github.com/cloudflare/cloudflared/archive/refs/tags/2026.12.2.tar.gz",
+    .hash = "e3d378cd68010c3f911b9ca33b3b3ea434de21ad5b0863ed5ceecaa311247a4a",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

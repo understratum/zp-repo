@@ -1,9 +1,9 @@
 .{
     .name = "miller",
-    .version = "6.23.0",
+    .version = "6.24.0",
     .license = "NOASSERTION",
-    .url = "https://github.com/johnkerl/miller/archive/refs/tags/v6.23.0.tar.gz",
-    .hash = "69df270081e0d9dbc9e15f8abf151324be63a6a224535d5f5142578435eba36f",
+    .url = "https://github.com/johnkerl/miller/archive/refs/tags/v6.24.0.tar.gz",
+    .hash = "e9ace8bc040a8e560899867b2b7d18023e3281c9d442de6583a75130adbfd776",
     .deps = .{},
     .hooks = .{
         .post_install = .{},
