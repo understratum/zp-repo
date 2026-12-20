@@ -1,9 +1,9 @@
 .{
     .name = "nushell",
-    .version = "0.117.0",
+    .version = "0.118.0",
     .license = "MIT",
-    .url = "https://github.com/nushell/nushell/archive/refs/tags/0.117.0.tar.gz",
-    .hash = "ccb5640f8f88b48787c946daf87a349972b939c2edbc5a3b4ca6fc0921bddd6b",
+    .url = "https://github.com/nushell/nushell/archive/refs/tags/0.118.0.tar.gz",
+    .hash = "0f9513a044e75503b6b34302f12812886d95d260febd4e0c2bbff0060bfb544b",
     .deps = .{},
     .hooks = .{
         .post_install = .{},
