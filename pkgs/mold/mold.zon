@@ -1,9 +1,9 @@
 .{
     .name = "mold",
-    .version = "3.0.0",
+    .version = "3.1.0",
     .license = "MIT",
-    .url = "https://github.com/rui314/mold/archive/refs/tags/v3.0.0.tar.gz",
-    .hash = "1dee837e227b0c3f2661def602ef8ddc0b889ae5b1d28c1ddec5f29e08e5ceb5",
+    .url = "https://github.com/rui314/mold/archive/refs/tags/v3.1.0.tar.gz",
+    .hash = "316190e9f5cb3d022f530fd745da2f969d6fcbdc922c7fbd25416f0e608fb399",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

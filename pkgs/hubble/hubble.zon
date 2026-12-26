@@ -1,9 +1,9 @@
 .{
     .name = "hubble",
-    .version = "1.20.5",
+    .version = "1.20.6",
     .license = "Apache-2.0",
-    .url = "https://github.com/cilium/hubble/archive/refs/tags/v1.20.5.tar.gz",
-    .hash = "eb31a0e3c4fd21528b644afc79387f1d227ce3cea8a89a361a789d091b18e519",
+    .url = "https://github.com/cilium/hubble/archive/refs/tags/v1.20.6.tar.gz",
+    .hash = "ded5d306e8a23004635540deaa886ce69e65ad3c681d788056a8b501c69b6e84",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

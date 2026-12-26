@@ -1,9 +1,9 @@
 .{
     .name = "simdjson",
-    .version = "5.4.1",
+    .version = "5.5.0",
     .license = "Apache-2.0",
-    .url = "https://github.com/simdjson/simdjson/archive/refs/tags/v5.4.1.tar.gz",
-    .hash = "69441a278d01f834d3af21b6298ed7943afebfd04053b3830d584b2c4149f646",
+    .url = "https://github.com/simdjson/simdjson/archive/refs/tags/v5.5.0.tar.gz",
+    .hash = "303efabe8349b54ff0cb01e2b90d95a5df818680aaa203961d71b0d99a4673ea",
     .deps = .{},
     .hooks = .{
         .post_install = .{ "ldconfig" },
