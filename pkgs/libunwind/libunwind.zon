@@ -1,9 +1,9 @@
 .{
     .name = "libunwind",
-    .version = "1.8.3",
+    .version = "1.10.0",
     .license = "MIT",
-    .url = "https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.3.tar.gz",
-    .hash = "4dcbdba4e25544d3753dbbcd5cc4cd36d3eb6e6d2f23d8ab61c0ee1ca6da54e3",
+    .url = "https://github.com/libunwind/libunwind/archive/refs/tags/v1.10.0.tar.gz",
+    .hash = "72c65fbf0126bb197eff5ff9ef5b9e298813f6db7c67048be4feef3c9a1725eb",
     .deps = .{},
     .hooks = .{
         .post_install = .{ "ldconfig" },

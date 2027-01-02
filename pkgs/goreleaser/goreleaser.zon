@@ -1,9 +1,9 @@
 .{
     .name = "goreleaser",
-    .version = "2.20.6",
+    .version = "2.20.7",
     .license = "MIT",
-    .url = "https://github.com/goreleaser/goreleaser/archive/refs/tags/v2.20.6.tar.gz",
-    .hash = "3b9d1a62a028b7ef2e8b38b9afa03cbafdfbc26b8d649b38adf270c481cc17d0",
+    .url = "https://github.com/goreleaser/goreleaser/archive/refs/tags/v2.20.7.tar.gz",
+    .hash = "ce7b7c775b58ea8061011c46494d746ae4b5f2183293fb33282b9f9f218a1eb0",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

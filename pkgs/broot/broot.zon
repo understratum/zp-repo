@@ -1,9 +1,9 @@
 .{
     .name = "broot",
-    .version = "1.63.0",
+    .version = "1.64.0",
     .license = "MIT",
-    .url = "https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz",
-    .hash = "e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a",
+    .url = "https://github.com/Canop/broot/archive/refs/tags/v1.64.0.tar.gz",
+    .hash = "bbe18883071cdef0e227768e89ff1c797450cd97449e02b007aab322ad3d9f44",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

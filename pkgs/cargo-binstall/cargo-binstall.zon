@@ -1,9 +1,9 @@
 .{
     .name = "cargo-binstall",
-    .version = "1.30.0",
+    .version = "1.31.0",
     .license = "GPL-3.0",
-    .url = "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.30.0.tar.gz",
-    .hash = "91b375158e32b421e11c463dc028c24a0ec5b69e6598f86c527c2897535f23f1",
+    .url = "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.31.0.tar.gz",
+    .hash = "cf4732637e9de31f72106d0a1a0c96254b2f22cc8caece3a9bbb6b27edd5e6ff",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

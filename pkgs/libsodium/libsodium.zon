@@ -1,9 +1,9 @@
 .{
     .name = "libsodium",
-    .version = "1.0.22-RELEASE",
+    .version = "1.0.23-RELEASE",
     .license = "NOASSERTION",
-    .url = "https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.22-RELEASE.tar.gz",
-    .hash = "5838bb0c3da6148c24ebe531d1ed1297de9a87aea77d426bcd99f289e681631c",
+    .url = "https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.23-RELEASE.tar.gz",
+    .hash = "c0c33f431c74b54b02375168589293bacba0cfb17dd5b0e801e4b06d47829b53",
     .deps = .{},
     .hooks = .{
         .post_install = .{ "ldconfig" },

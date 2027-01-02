@@ -1,9 +1,9 @@
 .{
     .name = "starship",
-    .version = "1.28.1",
+    .version = "1.28.2",
     .license = "ISC",
-    .url = "https://github.com/starship/starship/archive/refs/tags/v1.28.1.tar.gz",
-    .hash = "5594f98715739cd399f5ffccedafe1ae3b159985d8bcd6cbc73ccf7e1b2c2c34",
+    .url = "https://github.com/starship/starship/archive/refs/tags/v1.28.2.tar.gz",
+    .hash = "80cdadb9e462d1abe7b588fd9112cce54f5f0b0977251fabfcae71e9adf87e30",
     .deps = .{},
     .hooks = .{
         .post_install = .{},
