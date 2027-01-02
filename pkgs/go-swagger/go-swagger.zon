@@ -1,9 +1,9 @@
 .{
     .name = "go-swagger",
-    .version = "0.37.0",
+    .version = "0.39.0",
     .license = "Apache-2.0",
-    .url = "https://github.com/go-swagger/go-swagger/archive/refs/tags/v0.37.0.tar.gz",
-    .hash = "a72e17a3e3b2352172449c3fe79404b9ac264909e84c336ff57b1f29803d2fd6",
+    .url = "https://github.com/go-swagger/go-swagger/archive/refs/tags/v0.39.0.tar.gz",
+    .hash = "afc2188966b114470aeac8c37fbe8a4e4d20f04e4e828562385573be07ff6f67",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

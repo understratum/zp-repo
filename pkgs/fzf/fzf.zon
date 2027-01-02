@@ -1,9 +1,9 @@
 .{
     .name = "fzf",
-    .version = "0.76.0",
+    .version = "0.77.0",
     .license = "MIT",
-    .url = "https://github.com/junegunn/fzf/archive/refs/tags/v0.76.0.tar.gz",
-    .hash = "9e2d0314b6c580c56a64c23cafa652a61df43ca6682b8dcdc8f03187f452a811",
+    .url = "https://github.com/junegunn/fzf/archive/refs/tags/v0.77.0.tar.gz",
+    .hash = "80f2bf5b5f26ce39958de421f7c757a4ec1b42c365de037349b0acc101449f12",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

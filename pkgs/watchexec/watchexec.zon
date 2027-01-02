@@ -1,9 +1,9 @@
 .{
     .name = "watchexec",
-    .version = "2.9.1",
+    .version = "2.10.0",
     .license = "Apache-2.0",
-    .url = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.9.1.tar.gz",
-    .hash = "ebf6ab9c51677893be97ac67519115b6d2f021973370c8645702b01ca950aa3e",
+    .url = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.10.0.tar.gz",
+    .hash = "ec634f5d8958e6fbe7010c8ff132a61373840f516bdcf742176cd81577218c51",
     .deps = .{},
     .hooks = .{
         .post_install = .{},

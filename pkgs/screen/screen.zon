@@ -1,9 +1,9 @@
 .{
     .name = "screen",
-    .version = "5.0.3",
+    .version = "5.0.4",
     .license = "GPL-2.0-or-later",
-    .url = "https://ftp.gnu.org/gnu/screen/screen-5.0.3.tar.gz",
-    .hash = "941c98ffecdca4bff4bbd1cd6f08fbd18967353affc46521040a999dafbd39a2",
+    .url = "https://ftp.gnu.org/gnu/screen/screen-5.0.4.tar.gz",
+    .hash = "8abd465f20e7f5e0eb506557bfdb8f9dea411667a34403aad20b6391c718aa21",
     .deps = .{"ncurses"},
     .hooks = .{
         .post_install = .{},
